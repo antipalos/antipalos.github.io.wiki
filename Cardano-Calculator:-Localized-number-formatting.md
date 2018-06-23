@@ -84,9 +84,11 @@ Some locales actualy use non-arabic numbers (for example, [`bn` - Bengali](https
 For now - all the non-arabic digit-characters are **automatically converted to arabic digits**.
 
 Original Bengali formatting:
+
 ![Bengali formatting](https://i.imgur.com/9Vp7vMy.png)
 
 How it looks in our case:
+
 ![Fall-back to arabic](https://i.imgur.com/df41HbA.png)
 
 **Note, also:** that "weird" (non-classical) ordering is preserved. This is by-design feature, so that at least people would be familiar with the number ordering. If not satisfied with the digits being replaced by arabic, but the original order being preserved - user may always switch to the default or any other suitable locale.
